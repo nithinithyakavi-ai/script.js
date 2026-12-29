@@ -50,4 +50,57 @@ b.append(anc);
 var im=document.createElement("img");
 im.src="https://tse3.mm.bing.net/th/id/OIP.U_VJuupQohwnzXcKMztqWgHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3";
 im.alt="Car image";
-b.append(im)
+b.append(im);
+var ol = document.createElement("ol");
+ol.id = "list1";
+
+
+var li1 = document.createElement("li");
+li1.textContent = "Name";
+
+var li2 = document.createElement("li");
+li2.textContent = "Email";
+
+var li3 = document.createElement("li");
+li3.textContent = "password";
+
+
+
+var f = document.createElement("form");
+f.id = "form1";
+
+
+var n = document.createElement("input");
+n.type = "text";
+n.placeholder = "Enter Name";
+b.append(document.createElement("br"));
+
+var e = document.createElement("input");
+e.type="email";
+e.placeholder = "Enter Email";
+b.append(document.createElement("br"));
+var p = document.createElement("input");
+p.type = "password";
+p.placeholder = "Enter Password";
+b.append(document.createElement("br"));
+
+var btn = document.createElement("button");
+btn.textContent = "Submit";
+btn.type = "submit";
+
+f.append(n);
+f.append(e);
+f.append(p);
+f.append(btn);
+
+
+li1.append(f);
+
+
+ol.append(li1);
+ol.append(li2);
+ol.append(li3);
+
+
+b.append(ol);
+
