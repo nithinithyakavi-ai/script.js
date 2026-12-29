@@ -1,0 +1,10 @@
+var b=document.getElementById("body");
+var head=document.createElement("h1");
+head.style.color="plum";
+head.style.backgroundcolor="lavendar";
+head.textContent="Cloud Computing";
+head.style.borderstyle="solid";
+head.style.borderRadius="10px";
+head.style.textAlign="Centre";
+b.append(head);
+b.append(document.createElement("p").textContent="AI-Technology");
